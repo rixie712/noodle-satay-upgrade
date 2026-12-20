@@ -1,4 +1,4 @@
-"""Instant noodle upgrade entry, first draft after team review.
+"""Instant noodle upgrade entry, revised after team review.
 
 Gemini's peanut butter and chili crisp idea survived, but the chef
 judge weighs deliciousness first, so lime joined for brightness and
